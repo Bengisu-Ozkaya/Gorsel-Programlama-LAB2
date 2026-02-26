@@ -1,0 +1,10 @@
+# Visual Studio geçici dosyaları
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Diğer gereksiz dosyalar
+.vscode/
